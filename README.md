@@ -1,10 +1,14 @@
 # ENDY AI – TRỢ LÝ SỐ BẢO VỆ AN TOÀN HỌC ĐƯỜNG 🛡️🎒
 
+[![Deploy with Vercel](https://img.shields.io/badge/Vercel-Live%20Demo-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://endytrolysobaoveantoanhocduong-hmsj.vercel.app/)
+[![GitHub Repo](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/amerald90-cyber/endytrolysobaoveantoanhocduong)
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://en.wikipedia.org/wiki/HTML5)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
 
 > **"ENDY AI – Người bạn đồng hành thông minh, lá chắn số bảo vệ toàn diện cho học sinh trước mọi nguy cơ học đường và không gian mạng."**
+
+🌐 **Trải nghiệm trực tuyến ngay:** [https://endytrolysobaoveantoanhocduong-hmsj.vercel.app/](https://endytrolysobaoveantoanhocduong-hmsj.vercel.app/)
 
 ---
 

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Minh họa Đấu trường Trắc nghiệm</title>
+    <style>
+        body { margin: 0; padding: 24px; background: #f8fafc; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; display: flex; justify-content: center; }
+        .quiz-card { max-width: 820px; width: 100%; background: #ffffff; border-radius: 20px; border: 2px solid #e2e8f0; padding: 28px; box-shadow: 0 10px 30px rgba(0,0,0,0.06); }
+        .quiz-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; border-bottom: 2px solid #f1f5f9; padding-bottom: 14px; }
+        .quiz-title { font-size: 20px; font-weight: 800; color: #0f172a; display: flex; align-items: center; gap: 8px; }
+        .score-pill { background: #dcfce7; color: #15803d; padding: 6px 16px; border-radius: 20px; font-weight: 700; font-size: 15px; }
+        .topic-badge { display: inline-block; background: #e0f2fe; color: #0369a1; padding: 4px 12px; border-radius: 12px; font-size: 13px; font-weight: 700; margin-bottom: 10px; }
+        .question-text { font-size: 17px; font-weight: 700; color: #1e293b; line-height: 1.5; margin-bottom: 20px; }
+        .option { display: flex; align-items: center; gap: 14px; padding: 14px 18px; border: 2px solid #e2e8f0; border-radius: 14px; margin-bottom: 12px; font-size: 15px; background: #ffffff; cursor: pointer; }
+        .option.correct { border-color: #10b981; background: #ecfdf5; color: #065f46; font-weight: 600; }
+        .option-key { width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; background: #f1f5f9; color: #475569; }
+        .option.correct .option-key { background: #10b981; color: white; }
+        .explain-box { margin-top: 18px; padding: 16px 20px; background: #eff6ff; border-left: 5px solid #3b82f6; border-radius: 8px; color: #1e40af; font-size: 14.5px; line-height: 1.5; }
+        .action-bar { display: flex; justify-content: space-between; align-items: center; margin-top: 24px; padding-top: 16px; border-top: 1px solid #f1f5f9; }
+        .btn-next { background: #059669; color: white; padding: 12px 28px; border-radius: 12px; font-weight: 700; border: none; font-size: 15px; }
+    </style>
+</head>
+<body>
+    <div class="quiz-card">
+        <div class="quiz-header">
+            <div class="quiz-title">🎯 ĐẤU TRƯỜNG TRẮC NGHIỆM AN TOÀN HỌC ĐƯỜNG</div>
+            <div class="score-pill">Điểm: 10 / 10 ⭐</div>
+        </div>
+        <div class="topic-badge">Chủ đề: Phòng chống đuối nước & Kỹ năng cứu đuối</div>
+        <div class="question-text">Câu 3: Khi phát hiện bạn mình đang chới với dưới nước sâu và có dấu hiệu đuối nước, hành động ĐẦU TIÊN và QUAN TRỌNG NHẤT em cần làm là gì?</div>
+        
+        <div class="option">
+            <div class="option-key">A</div>
+            <div>Lập tức nhảy ngay xuống nước để bơi ra kéo bạn vào bờ.</div>
+        </div>
+        <div class="option correct">
+            <div class="option-key">✓</div>
+            <div>Hô hoán thật to để gọi người lớn trợ giúp, đồng thời tìm các vật nổi (phao, cành cây, can nhựa, dây) ném cho bạn bám vào.</div>
+        </div>
+        <div class="option">
+            <div class="option-key">C</div>
+            <div>Bỏ chạy đi tìm người cứu mà không quan sát hay kêu gọi xung quanh.</div>
+        </div>
+        <div class="option">
+            <div class="option-key">D</div>
+            <div>Nắm tay thành chuỗi nhiều bạn kéo dài xuống nước để kéo bạn lên.</div>
+        </div>
+
+        <div class="explain-box">
+            <b>💡 Lời giải thích từ Endy AI:</b> Tuyệt đối không được nhảy xuống nước cứu bạn khi chưa được huấn luyện cứu đuối chuyên nghiệp vì nạn nhân trong cơn hoảng loạn sẽ ôm chặt dìm em xuống. Biện pháp an toàn và hiệu quả nhất là <i>cứu đuối gián tiếp trên cạn</i>: Hô hoán người lớn và tận dụng các vật liệu nổi xung quanh.
+        </div>
+
+        <div class="action-bar">
+            <div style="font-size: 14px; color: #64748b; font-weight: 600;">Câu hỏi 3 trên 10 • Ngân hàng 400 câu hỏi</div>
+            <button class="btn-next">Câu tiếp theo ➔</button>
+        </div>
+    </div>
+</body>
+</html>
