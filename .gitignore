@@ -11,3 +11,6 @@ $RECYCLE.BIN/
 *.log
 .vscode/
 .idea/
+
+# Office temporary lock files
+~$*
