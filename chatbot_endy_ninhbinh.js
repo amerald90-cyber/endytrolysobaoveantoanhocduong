@@ -9744,6 +9744,27 @@
         'à', 'ạ', 'nhé', 'hỏi', 'về', 'giúp', 'tôi', 'mình', 'em', 'bạn', 'nha', 'cho_hỏi'
     ]);
 
+    // HÀM KIỂM TRA RANH GIỚI TỪ (HỖ TRỢ ĐẦY ĐỦ TIẾNG VIỆT UNICODE)
+    let WORD_CHAR_RE;
+    try {
+        WORD_CHAR_RE = new RegExp('[\\p{L}\\p{N}_]', 'u');
+    } catch (e) {
+        WORD_CHAR_RE = /[0-9a-zA-Z_À-ỹà-ỹĐđ]/;
+    }
+
+    function hasWordBoundary(text, term) {
+        if (!text || !term) return false;
+        let idx = text.indexOf(term);
+        while (idx !== -1) {
+            const beforeOk = idx === 0 || !WORD_CHAR_RE.test(text[idx - 1]);
+            const afterIdx = idx + term.length;
+            const afterOk = afterIdx >= text.length || !WORD_CHAR_RE.test(text[afterIdx]);
+            if (beforeOk && afterOk) return true;
+            idx = text.indexOf(term, idx + 1);
+        }
+        return false;
+    }
+
     // BỘ LỌC AN TOÀN & ĐỘNG CƠ TÌM KIẾM ĐỐI SOÁT TRỌNG SỐ TÍCH LŨY THÔNG MINH
     function generateSmartResponse(userQuery) {
         if (!userQuery || typeof userQuery !== 'string') return "Em hãy đặt câu hỏi để Endy hỗ trợ nhé!";
@@ -10122,6 +10143,7 @@
     function formatText(text) {
         if (!text) return '';
         return text
+            .replace(/\\n/g, '\n')
             .replace(/\*\*(.*?)\*\*/g, '<b>$1</b>')
             .replace(/\*(.*?)\*/g, '<i>$1</i>')
             .replace(/\n/g, '<br>');
@@ -10142,15 +10164,20 @@
         if (!customText) input.value = '';
         
         setTimeout(() => {
-            const reply = generateSmartResponse(text);
-            addMessage('bot', reply);
-            playTingSound();
-            body.scrollTop = body.scrollHeight;
+            try {
+                const reply = generateSmartResponse(text);
+                addMessage('bot', reply);
+                playTingSound();
+                body.scrollTop = body.scrollHeight;
+            } catch (err) {
+                console.error('Endy AI error:', err);
+                addMessage('bot', 'Xin lỗi em, Endy đang gặp trục trặc nhỏ khi xử lý câu hỏi này. Em thử hỏi lại giúp Endy nhé!');
+            }
         }, 200);
     }
 
     send.onclick = () => handleSend();
-    input.onkeypress = (e) => { if (e.key === 'Enter') handleSend(); };
+    input.onkeydown = (e) => { if (e.key === 'Enter') handleSend(); };
 
     // Bắt sự kiện chọn câu hỏi nhanh từ chip gợi ý
     container.addEventListener('click', (e) => {
